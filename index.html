@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>جوشکار حرفه‌ای | نمونه‌کارها</title>
+<meta name="description" content="جوشکار حرفه‌ای؛ جوشکاری برق، آرگون و CO2، ساخت درب، نرده و سازه فلزی. نمونه‌کارها و راه‌های تماس.">
+<meta name="claude:search" content="صفحهٔ معرفی و نمونه‌کار جوشکار حرفه‌ای با گالری عکس، خدمات و راه‌های تماس. صاحب صفحه می‌تواند اطلاعات و عکس‌ها را ویرایش کند.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#121212; --bg2:#1a1a1b; --panel:#202022; --line:#333336; --ink:#f1eee9; --mut:#b4afa7;
+  --fire:#ff7a1a; --fire2:#ffb21f; --steel:#8c9aa8;
+  box-sizing:border-box;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Vazirmatn",Tahoma,system-ui,sans-serif;line-height:1.8;
+  padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:rgba(18,18,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;min-width:0}
+.brand b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mark{width:34px;height:34px;flex:none;border-radius:8px;background:linear-gradient(135deg,var(--fire),var(--fire2));display:grid;place-items:center;color:#1a1209}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--mut);font-size:15px}
+nav ul a:hover{color:var(--ink)}
+@media(max-width:640px){nav ul{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  background:
+   radial-gradient(60% 80% at 15% 0%,rgba(255,122,26,.22),transparent 60%),
+   repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 14px),var(--bg)}
+.hero .wrap{padding-top:clamp(56px,10vw,110px);padding-bottom:clamp(56px,10vw,110px);position:relative;z-index:2}
+.tag{display:inline-block;color:var(--fire2);border:1px solid rgba(255,178,31,.4);padding:2px 14px;border-radius:99px;font-size:14px;font-weight:600}
+h1{font-size:clamp(34px,7vw,66px);line-height:1.2;margin:18px 0 12px;font-weight:900}
+h1 em{font-style:normal;color:var(--fire)}
+.lead{max-width:620px;color:var(--mut);font-size:clamp(16px,2.2vw,19px);margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:800;font-size:16px;text-decoration:none;cursor:pointer;
+  padding:12px 24px;border-radius:8px;border:1px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:linear-gradient(135deg,var(--fire),var(--fire2));color:#1a1209}
+.btn.sec{background:transparent;border-color:var(--steel);color:var(--ink)}
+.btn.sec:hover{background:var(--panel)}
+.spark{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:var(--fire2);box-shadow:0 0 10px 3px var(--fire);opacity:0;animation:rise 4s linear infinite;z-index:1}
+@keyframes rise{0%{opacity:0;transform:translate(0,0) scale(1)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx),-340px) scale(.3)}}
+@media(prefers-reduced-motion:reduce){.spark{display:none}.btn{transition:none}html{scroll-behavior:auto}}
+
+/* sections */
+section{padding:clamp(48px,8vw,84px) 0;border-bottom:1px solid var(--line)}
+.h2{display:flex;align-items:center;gap:12px;margin:0 0 28px;font-size:clamp(24px,4vw,34px);font-weight:900}
+.h2::before{content:"";width:6px;height:30px;background:var(--fire);border-radius:2px}
+.about p{max-width:760px;color:var(--mut);font-size:17px;margin:0;white-space:pre-line}
+.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;gap:14px;align-items:flex-start}
+.card i{font-style:normal;font-weight:900;color:var(--fire);font-size:20px;min-width:30px;font-variant-numeric:tabular-nums}
+.card span{font-weight:600}
+
+/* gallery */
+.gal{columns:3 260px;column-gap:14px}
+.shot{position:relative;break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);cursor:zoom-in;border:1px solid var(--line)}
+.shot img{display:block;width:100%;height:auto;transition:transform .5s}
+.shot:hover img{transform:scale(1.04)}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(255,122,26,.35),transparent 45%);opacity:0;transition:opacity .3s}
+.shot:hover::after{opacity:1}
+.del{position:absolute;top:8px;left:8px;z-index:3;width:36px;height:36px;border-radius:8px;border:0;background:rgba(0,0,0,.75);color:#fff;font-size:18px;cursor:pointer}
+.empty{border:2px dashed var(--line);border-radius:10px;padding:40px 20px;text-align:center;color:var(--mut)}
+
+/* contact */
+.contact .lead{margin-bottom:22px}
+.ci{display:grid;gap:10px;margin-top:24px;color:var(--mut)}
+footer{padding:26px 0 90px;text-align:center;color:var(--mut);font-size:14px}
+
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;padding:20px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:100%;border-radius:6px}
+#lb button{position:absolute;background:rgba(255,255,255,.1);border:0;color:#fff;width:48px;height:48px;border-radius:50%;font-size:26px;cursor:pointer}
+#lb .x{top:calc(14px + env(safe-area-inset-top,0px));left:14px}
+#lb .pv{right:14px;top:50%}#lb .nx{left:14px;top:50%}
+
+/* owner dock + modal */
+#dock{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:14px;z-index:40;display:flex;gap:8px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--fire);padding:8px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.6)}
+#dock[hidden],#modal[hidden]{display:none}
+#dock .btn{padding:8px 16px;font-size:14px}
+#status{position:fixed;bottom:calc(86px + env(safe-area-inset-bottom,0px));left:14px;z-index:40;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px;max-width:80vw}
+#status:empty{display:none}
+#modal{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.75);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:20px}
+#modal form{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:22px;width:100%;max-width:560px;margin:auto;display:grid;gap:12px}
+#modal h3{margin:0 0 4px}
+#modal label{display:grid;gap:4px;font-size:14px;color:var(--mut)}
+#modal input,#modal textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+#modal input:focus,#modal textarea:focus{outline:2px solid var(--fire);border-color:transparent}
+#modal .row{display:flex;gap:10px;justify-content:flex-start}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></span><b id="navName">جوشکار حرفه‌ای</b></a>
+    <ul><li><a href="#services">خدمات</a></li><li><a href="#works">نمونه‌کارها</a></li><li><a href="#contact">تماس</a></li></ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <span class="spark" style="right:12%;--dx:-40px;animation-delay:0s"></span>
+  <span class="spark" style="right:22%;--dx:30px;animation-delay:1.2s"></span>
+  <span class="spark" style="right:31%;--dx:-20px;animation-delay:2.1s"></span>
+  <span class="spark" style="right:44%;--dx:50px;animation-delay:.6s"></span>
+  <span class="spark" style="right:58%;--dx:-50px;animation-delay:2.8s"></span>
+  <div class="wrap">
+    <span class="tag" id="hTitle">جوشکار حرفه‌ای</span>
+    <h1 id="hName">نام شما</h1>
+    <p class="lead" id="hTag"></p>
+    <div class="cta" id="heroCta"></div>
+  </div>
+</header>
+
+<section id="about" class="about"><div class="wrap"><h2 class="h2">دربارهٔ من</h2><p id="aboutText"></p></div></section>
+<section id="services"><div class="wrap"><h2 class="h2">خدمات</h2><div class="svc" id="svc"></div></div></section>
+<section id="works"><div class="wrap"><h2 class="h2">نمونه‌کارها</h2><div class="gal" id="gal"></div></div></section>
+<section id="contact" class="contact"><div class="wrap">
+  <h2 class="h2">تماس و سفارش</h2>
+  <p class="lead">برای برآورد قیمت و هماهنگی بازدید، پیام بدهید یا تماس بگیرید.</p>
+  <div class="cta" id="contactCta"></div>
+  <div class="ci" id="ci"></div>
+</div></section>
+<footer><div class="wrap" id="foot"></div></footer>
+
+<div id="lb"><button class="x" aria-label="بستن">×</button><button class="pv" aria-label="قبلی">›</button><button class="nx" aria-label="بعدی">‹</button><img alt=""></div>
+<div id="status" role="status"></div>
+<div id="dock" hidden>
+  <button class="btn pri" id="addBtn">＋ افزودن عکس</button>
+  <button class="btn sec" id="editBtn">✎ ویرایش اطلاعات</button>
+  <input type="file" id="file" accept="image/*" multiple hidden>
+</div>
+<div id="modal" hidden>
+  <form id="form">
+    <h3>ویرایش اطلاعات</h3>
+    <label>نام و نام‌خانوادگی<input name="name"></label>
+    <label>عنوان (مثلاً جوشکار برق و آرگون)<input name="title"></label>
+    <label>جملهٔ معرفی کوتاه<input name="tagline"></label>
+    <label>شهر / محدودهٔ فعالیت<input name="city"></label>
+    <label>شمارهٔ تماس<input name="phone" inputmode="tel" dir="ltr"></label>
+    <label>واتساپ (اگر فرق دارد؛ خالی = همان شماره)<input name="whatsapp" inputmode="tel" dir="ltr"></label>
+    <label>تلگرام (آیدی بدون @)<input name="telegram" dir="ltr"></label>
+    <label>اینستاگرام (آیدی بدون @)<input name="instagram" dir="ltr"></label>
+    <label>دربارهٔ من<textarea name="about" rows="4"></textarea></label>
+    <label>خدمات (هر خط یک مورد)<textarea name="services" rows="6"></textarea></label>
+    <div class="row"><button class="btn pri" type="submit">ذخیره و انتشار</button><button class="btn sec" type="button" id="cancel">انصراف</button></div>
+  </form>
+</div>
+
+<script type="application/json" id="data">{"profile":{"name":"نام و نام‌خانوادگی","title":"جوشکار حرفه‌ای","tagline":"جوشکاری برق، آرگون و CO₂ با دقت بالا و تحویل به‌موقع","city":"","phone":"","whatsapp":"","telegram":"","instagram":"","about":"در این بخش دربارهٔ تجربه، نوع کارها و روش کار خود بنویسید.","services":"جوشکاری برق و سازه‌های فلزی\nجوشکاری آرگون (استیل و آلومینیوم)\nجوشکاری CO₂\nساخت درب، پنجره و نرده\nساخت و تعمیر اسکلت و سوله\nتعمیرات و جوشکاری در محل"},"works":[]}</script>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id);};
+  var D;try{D=JSON.parse($('data').textContent);}catch(e){D={};}
+  var P=D.profile||{}, works=D.works||[];
+  var artifact=null, canEdit=false, cur=0;
+  var standalone=typeof claude==='undefined';
+
+  function say(t){$('status').textContent=t||'';}
+  function mk(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+  function digits(s){return (s||'').replace(/[۰-۹]/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'.indexOf(d);}).replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d);}).replace(/[^\d+]/g,'');}
+  function intl(s){var d=digits(s).replace(/^\+/,'');if(d.indexOf('00')===0)d=d.slice(2);else if(d.charAt(0)==='0')d='98'+d.slice(1);return d;}
+  function handle(s){return (s||'').trim().replace(/^https?:\/\/[^/]+\//,'').replace(/^@/,'').replace(/\/$/,'');}
+
+  function link(txt,href,cls){var a=mk('a','btn '+cls,txt);a.href=href;if(/^http/.test(href)){a.target='_blank';a.rel='noopener';}return a;}
+
+  function renderInfo(){
+    var name=P.name||'نام شما';
+    document.title=name+' | '+(P.title||'جوشکار حرفه‌ای');
+    $('navName').textContent=name;
+    $('hName').textContent=name;
+    $('hTitle').textContent=P.title||'جوشکار حرفه‌ای';
+    $('hTag').textContent=P.tagline||'';
+    $('aboutText').textContent=P.about||'';
+    var s=$('svc');s.textContent='';
+    (P.services||'').split('\n').map(function(x){return x.trim();}).filter(Boolean).forEach(function(x,i){
+      var c=mk('div','card');c.appendChild(mk('i',null,String(i+1).padStart(2,'0')));c.appendChild(mk('span',null,x));s.appendChild(c);
+    });
+    var hc=$('heroCta'),cc=$('contactCta'),ci=$('ci');hc.textContent='';cc.textContent='';ci.textContent='';
+    var tel=digits(P.phone),wa=intl(P.whatsapp||P.phone),tg=handle(P.telegram),ig=handle(P.instagram);
+    if(tel){hc.appendChild(link('تماس: '+P.phone,'tel:'+tel,'pri'));cc.appendChild(link('تماس تلفنی','tel:'+tel,'pri'));}
+    hc.appendChild(link('مشاهدهٔ نمونه‌کارها','#works','sec'));
+    if(wa)cc.appendChild(link('واتساپ','https://wa.me/'+wa,'sec'));
+    if(tg)cc.appendChild(link('تلگرام','https://t.me/'+tg,'sec'));
+    if(ig)cc.appendChild(link('اینستاگرام','https://instagram.com/'+ig,'sec'));
+    if(P.city)ci.appendChild(mk('div',null,'محدودهٔ فعالیت: '+P.city));
+    if(P.phone){var ph=mk('div',null,'شمارهٔ تماس: ');var sp=mk('span',null,P.phone);sp.dir='ltr';ph.appendChild(sp);ci.appendChild(ph);}
+    $('foot').textContent='© '+name+' — '+(P.title||'جوشکار حرفه‌ای');
+  }
+
+  function renderGal(){
+    var g=$('gal');g.textContent='';
+    if(!works.length){g.className='';g.appendChild(mk('div','empty',canEdit?'هنوز عکسی اضافه نشده؛ با دکمهٔ «افزودن عکس» پایین صفحه شروع کن.':'نمونه‌کارها به‌زودی اضافه می‌شود.'));return;}
+    g.className='gal';
+    works.forEach(function(src,i){
+      var f=mk('figure','shot');f.style.margin='0 0 14px';
+      var im=mk('img');im.loading='lazy';im.alt='نمونه‌کار جوشکاری '+(i+1);im.src=src;f.appendChild(im);
+      f.addEventListener('click',function(){openLb(i);});
+      if(canEdit){
+        var d=mk('button','del','🗑');d.title='حذف';d.setAttribute('aria-label','حذف عکس');
+        d.addEventListener('click',function(ev){
+          ev.stopPropagation();
+          if(d.dataset.sure!=='1'){d.dataset.sure='1';d.textContent='؟';setTimeout(function(){d.dataset.sure='';d.textContent='🗑';},2500);return;}
+          works.splice(i,1);renderGal();save('در حال ذخیره…');
+        });
+        f.appendChild(d);
+      }
+      g.appendChild(f);
+    });
+  }
+
+  /* lightbox */
+  var lb=$('lb'),lbImg=lb.querySelector('img');
+  function openLb(i){cur=i;lbImg.src=works[i];lb.classList.add('on');}
+  function step(n){cur=(cur+n+works.length)%works.length;lbImg.src=works[cur];}
+  lb.querySelector('.x').onclick=function(e){e.stopPropagation();lb.classList.remove('on');};
+  lb.querySelector('.pv').onclick=function(e){e.stopPropagation();step(-1);};
+  lb.querySelector('.nx').onclick=function(e){e.stopPropagation();step(1);};
+  lb.addEventListener('click',function(e){if(e.target===lb)lb.classList.remove('on');});
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('on'))return;
+    if(e.key==='Escape')lb.classList.remove('on');
+    if(e.key==='ArrowLeft')step(1);if(e.key==='ArrowRight')step(-1);
+  });
+
+  /* save */
+  async function save(msg){
+    var json=JSON.stringify({profile:P,works:works}).replace(/</g,'\\u003c');
+    if(json.length>14e6){say('حجم صفحه زیاد شد؛ چند عکس قدیمی را حذف کن.');return false;}
+    var clone=document.documentElement.cloneNode(true);
+    clone.querySelector('#data').textContent=json;
+    clone.querySelector('#gal').textContent='';
+    clone.querySelector('#status').textContent='';
+    clone.querySelector('#dock').setAttribute('hidden','');
+    clone.querySelector('#modal').setAttribute('hidden','');
+    clone.querySelector('#lb').className='';
+    clone.querySelector('#lb img').removeAttribute('src');
+    var html='<!DOCTYPE html>\n'+clone.outerHTML;
+    say(msg||'در حال ذخیره…');
+    if(standalone){
+      var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download='index.html';a.click();
+      say('فایل index.html دانلود شد؛ آن را جایگزین فایل قبلی روی هاست کن.');return true;
+    }
+    try{await artifact.publish(html);return true;}
+    catch(err){
+      if(err&&err.code==='conflict')return false;
+      say((err&&(err.code==='not_writer'||err.code==='not_granted'))?'اجازهٔ ویرایش نداری.':'ذخیره نشد: '+((err&&err.message)||''));
+      return false;
+    }
+  }
+
+  /* upload */
+  function toData(file){
+    return new Promise(function(res,rej){
+      var url=URL.createObjectURL(file),img=new Image();
+      img.onload=function(){
+        var s=Math.min(1,1200/Math.max(img.width,img.height));
+        var c=document.createElement('canvas');c.width=Math.round(img.width*s);c.height=Math.round(img.height*s);
+        var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(img,0,0,c.width,c.height);
+        URL.revokeObjectURL(url);res(c.toDataURL('image/jpeg',.8));
+      };
+      img.onerror=function(){URL.revokeObjectURL(url);rej(new Error('این فایل عکس معتبر نیست'));};
+      img.src=url;
+    });
+  }
+  $('addBtn').onclick=function(){$('file').click();};
+  $('file').onchange=async function(){
+    var files=Array.prototype.slice.call(this.files);if(!files.length)return;
+    $('addBtn').disabled=true;var added=[];
+    for(var i=0;i<files.length;i++){say('آماده‌سازی '+(i+1)+' از '+files.length+' …');
+      try{added.push(await toData(files[i]));}catch(e){say('خطا: '+e.message);}}
+    this.value='';
+    if(added.length){works=added.reverse().concat(works);renderGal();await save('در حال ذخیره و انتشار…');}
+    $('addBtn').disabled=false;
+  };
+
+  /* edit modal */
+  var modal=$('modal'),form=$('form');
+  $('editBtn').onclick=function(){
+    ['name','title','tagline','city','phone','whatsapp','telegram','instagram','about','services'].forEach(function(k){form.elements[k].value=P[k]||'';});
+    modal.hidden=false;
+  };
+  $('cancel').onclick=function(){modal.hidden=true;};
+  form.onsubmit=async function(e){
+    e.preventDefault();
+    ['name','title','tagline','city','phone','whatsapp','telegram','instagram','about','services'].forEach(function(k){P[k]=form.elements[k].value.trim();});
+    modal.hidden=true;renderInfo();await save('در حال ذخیره و انتشار…');
+  };
+
+  renderInfo();renderGal();
+  (async function(){
+    if(standalone){canEdit=location.hash==='#admin';}
+    else{
+      try{
+        artifact=await claude.use('artifact');
+        var user=await claude.use('user');
+        canEdit=!!artifact&&!!user&&await user.canEdit();
+      }catch(e){}
+    }
+    $('dock').hidden=!canEdit;
+    if(canEdit)renderGal();
+  })();
+})();
+</script>
+</body>
+</html>
